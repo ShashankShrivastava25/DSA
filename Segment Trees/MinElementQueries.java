@@ -43,8 +43,8 @@ public class MinElementQueries {
     public static void updateUtil(int i, int si, int sj, int idx, int newVal) { // TC O(logn)
         if (idx < si || idx > sj) { // do not lies in range si to sj
             return;
-        } 
-        
+        }
+
         if (si == sj) {
             tree[i] = newVal;
             return;
